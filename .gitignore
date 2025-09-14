@@ -1,0 +1,55 @@
+# ⚠️ NO subir entornos virtuales
+env/
+.venv/
+venv/
+ENV/
+env.bak/
+*.env/
+
+# Archivos de configuración de IDEs (VSCode, PyCharm, etc.)
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de logs
+*.log
+
+# Archivos de base de datos
+*.sqlite3
+*.db
+
+# Archivos de entorno y variables sensibles
+.env
+.env.*
+
+# Salidas de pruebas o builds
+dist/
+build/
+*.egg-info/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Archivos de cobertura de pruebas
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Otros
+*.swp
+*.bak
+*.tmp
+*.orig
